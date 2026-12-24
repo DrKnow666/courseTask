@@ -1,8 +1,0 @@
-P28. 在一台主机上安装并编译 TCPClient 和 UDPClient Python 程序，在另一台主机上安装并编译 TCPServer 和 UDPServer 程序。
-a. 假设你在运行 TCPServer 之前运行 TCPClient，将发生什么现象？为什么？
-b. 假设你在运行 UDPServer 之前运行 UDPClient，将发生什么现象？为什么？
-c. 如果你对客户端和服务器端使用了不同的端口，将发生什么现象？
-
-P29. 假定在 UDPClient.py 中在创建套接字后增加了下面一行：
-clientSocket.bind (('', 5432))
-有必要修改 UDPServer.py 吗？UDPClient 和 UDPServer 中的套接字端口号是多少？在变化之前它们是多少？
